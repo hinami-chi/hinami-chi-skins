@@ -5,23 +5,55 @@
 IF ANY ZELDA IS NOT WORKING PLEASE TELL ME FOR FIX IT :V
 
 # [hinami-chi v1.3.3 EZ 2026-11-19 22:48.osk.osk](https://drive.google.com/file/d/1xQH9gotVTHHJqhmpd93lOqCHnoXmqxL-/view?usp=drivesdk)
+![](img/hinami-chi v1.3.3 EZ 2026-11-19 22:48.osk.osk.jpg)
+
 # [hinami-chi's v3.2 colors 2026-10-20 21:42.osk.osk](https://drive.google.com/file/d/1wPXqyvigkS08o9pkqoWVY32ioa08kXWV/view?usp=drivesdk)
+![](img/hinami-chi's v3.2 colors 2026-10-20 21:42.osk.osk.jpg)
+
 # [hinami-chi's v3.1 colors 2026-10-10 01:56.osk.osk](https://drive.google.com/file/d/1zw9skjlaRXRz_q1FO7bTV7aAsK9EFIke/view?usp=drivesdk)
-# [hinami-chi's v3.1 colors 2026-08-17 20:45.osk.osk](https://drive.google.com/file/d/1LFhu5vVPCRTsxWouPmQPAvNGKPLb9Wrn/view?usp=drivesdk)
+![](img/hinami-chi's v3.1 colors 2026-10-10 01:56.osk.osk.jpg)
+
 # [hinami-chi's v3.1 colors 2026-08-17 20:45.osk.osk](https://drive.google.com/file/d/1N2nA87mmSkpMj3UoYExMUB8QYuAklwSS/view?usp=drivesdk)
+![](img/hinami-chi's v3.1 colors 2026-08-17 20:45.osk.osk.jpg)
+
 # [hinami-chi's v3.1 colors 2026-07-27 20:35.osk.osk](https://drive.google.com/file/d/1VDhA3wxKbqJDAP1OjoQr95FiiGbvLUti/view?usp=drivesdk)
+![](img/hinami-chi's v3.1 colors 2026-07-27 20:35.osk.osk.jpg)
+
 # [hinami-chi's v3.1 colors 2026-05-28 19:22.osk.osk](https://drive.google.com/file/d/1KOOUgz7A_NrZbwkABpTohyzrhvCKMy8B/view?usp=drivesdk)
+![](img/hinami-chi's v3.1 colors 2026-05-28 19:22.osk.osk.jpg)
+
 # [hinami Cookiezi 17 2016-02-27 2026-05-12 20:09.osk.osk](https://drive.google.com/file/d/1RETiQ3hNMcOIyuh0rKBkj7Dkf4LqS5Nl/view?usp=drivesdk)
+![](img/hinami Cookiezi 17 2016-02-27 2026-05-12 20:09.osk.osk.jpg)
+
 # [hinami-chi's v3.1 colors 2026-05-12 20:03.osk.osk](https://drive.google.com/file/d/1wUpnsoybGELfp_pTy5l1r6mS5CKg9-W3/view?usp=drivesdk)
+![](img/hinami-chi's v3.1 colors 2026-05-12 20:03.osk.osk.jpg)
+
 # [hinami Cookiezi 17 2016-02-27 2026-05-08 20:30.osk.osk](https://drive.google.com/file/d/1LuGjI2gvaXTpyNEoXXafy92RfkisRuU0/view?usp=drivesdk)
+![](img/hinami Cookiezi 17 2016-02-27 2026-05-08 20:30.osk.osk.jpg)
+
 # [hinami-chi's v3.1 2026-04-10 21:01.osk.osk](https://drive.google.com/file/d/14bWdxmM45YYbaZbr43Q3L0dfNW4SM6OA/view?usp=drivesdk)
+![](img/hinami-chi's v3.1 2026-04-10 21:01.osk.osk.jpg)
+
 # [hinami-chi's v3.1 2026-03-d 22:18.osk.osk](https://drive.google.com/file/d/1UJdyypKVA4AeN5FDMgxe9893cokpypFM/view?usp=drivesdk)
+![](img/hinami-chi's v3.1 2026-03-d 22:18.osk.osk.jpg)
+
 # [hinami-chi's v3.1 2026-02-d 21:53.osk.osk](https://drive.google.com/file/d/1-REiADICJZgfNa-Js50ffwCeCUNyAduq/view?usp=drivesdk)
+![](img/hinami-chi's v3.1 2026-02-d 21:53.osk.osk.jpg)
+
 # [azerinne v1.11 edited by hinami-chi v2.0 2026-01-d 22:10.osk.osk](https://drive.google.com/file/d/1COlVQML_bL_2fo55A2pDxYt1otk2G3FU/view?usp=drivesdk)
+![](img/azerinne v1.11 edited by hinami-chi v2.0 2026-01-d 22:10.osk.osk.jpg)
+
 # [azerinne v1.11 edited by hinami-chi v2.0 2026-01-d 22:51.osk.osk](https://drive.google.com/file/d/1foi_LIYqAPTsbAPiSxsBsJhwJTuRlFkr/view?usp=drivesdk)
+![](img/azerinne v1.11 edited by hinami-chi v2.0 2026-01-d 22:51.osk.osk.jpg)
+
 # [hinami-chi's v3.1 2026-01-d 22:10.osk.osk](https://drive.google.com/file/d/13cfJ7YCHdNpoX_XqXlrQDN9kSnp1KK_g/view?usp=drivesdk)
+![](img/hinami-chi's v3.1 2026-01-d 22:10.osk.osk.jpg)
+
 # [;( noz 2026-01-08 21:13.osk.osk](https://drive.google.com/file/d/1hib71LWDKbFDd3vHdc2icUS1K_0vxw2a/view?usp=drivesdk)
+![](img/;(%20noz%202026-01-08%2021:13.osk.osk.jpg)
+
 # [hinami-chi's v3.1 2026-01-07 19:41.osk.osk](https://drive.google.com/file/d/1nnhEdUbtEbIW4Ar2ebnGr1ULFgHr5iWh/view?usp=drivesdk)
+![](img/hinami-chi's%20v3.1%202026-01-07%2019:41.osk.osk.jpg)
 
 # [hinami-chi's v1.1 2025-12-15 22:16.osk.osk](https://drive.google.com/file/d/1GPScGXoIQgEBXTqLAKObYDxNEqf6rMpL/view?usp=drivesdk)
 ![](img/hinami-chi_s%20v1.1%202025-12-15%2022_16.osk.jpg)

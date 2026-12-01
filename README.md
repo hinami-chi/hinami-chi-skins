@@ -1,6 +1,9 @@
 # hinami-chi-skins
 
+# [my drive with latests skins](https://drive.google.com/drive/folders/19QmmP7DTI1yNsr-K4JN9KtHnMoKdqDg3)
+
 IF ANY ZELDA IS NOT WORKING PLEASE TELL ME FOR FIX IT :V
+
 # [hinami-chi v1.3.3 EZ 2026-11-19 22:48.osk.osk](https://drive.google.com/file/d/1xQH9gotVTHHJqhmpd93lOqCHnoXmqxL-/view?usp=drivesdk)
 # [hinami-chi's v3.2 colors 2026-10-20 21:42.osk.osk](https://drive.google.com/file/d/1wPXqyvigkS08o9pkqoWVY32ioa08kXWV/view?usp=drivesdk)
 # [hinami-chi's v3.1 colors 2026-10-10 01:56.osk.osk](https://drive.google.com/file/d/1zw9skjlaRXRz_q1FO7bTV7aAsK9EFIke/view?usp=drivesdk)
@@ -21,7 +24,7 @@ IF ANY ZELDA IS NOT WORKING PLEASE TELL ME FOR FIX IT :V
 # [hinami-chi's v3.1 2026-01-07 19:41.osk.osk](https://drive.google.com/file/d/1nnhEdUbtEbIW4Ar2ebnGr1ULFgHr5iWh/view?usp=drivesdk)
 # [hinami-chi's v1.1 2025-12-15 22:16.osk.osk](https://drive.google.com/file/d/1GPScGXoIQgEBXTqLAKObYDxNEqf6rMpL/view?usp=drivesdk)
 ![](https://i.ibb.co/1fQpnCRz/hinami-chi-s-v1-1-2025-12-15-22-16-osk-screenshot.png)
-# [my drive with latests skins](https://drive.google.com/drive/folders/19QmmP7DTI1yNsr-K4JN9KtHnMoKdqDg3)
+
 # [hinami-chi's v1.1 2025-12-15 22:16.osk.osk](https://drive.google.com/file/d/1GPScGXoIQgEBXTqLAKObYDxNEqf6rMpL/view?usp=drivesdk)
 ![](img/hinami-chi_s%20v1.1%202025-12-15%2022_16.osk.jpg)
 

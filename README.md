@@ -50,7 +50,7 @@ IF ANY ZELDA IS NOT WORKING PLEASE TELL ME FOR FIX IT :V
 ![](img/hinami-chi's%20v3.1%202026-01-d%2022:10.osk.osk.jpg)
 
 # [;( noz 2026-01-08 21:13.osk.osk](https://drive.google.com/file/d/1hib71LWDKbFDd3vHdc2icUS1K_0vxw2a/view?usp=drivesdk)
-![](img/;(%20noz%202026-01-08%2021:13.osk.osk.jpg)
+![](https://github.com/hinami-chi/hinami-chi-skins/blob/main/img/;(%20noz%202026-01-08%2021:13.osk.osk.jpg?raw=true)
 
 # [hinami-chi's v3.1 2026-01-07 19:41.osk.osk](https://drive.google.com/file/d/1nnhEdUbtEbIW4Ar2ebnGr1ULFgHr5iWh/view?usp=drivesdk)
 ![](img/hinami-chi's%20v3.1%202026-01-07%2019:41.osk.osk.jpg)

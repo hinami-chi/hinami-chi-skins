@@ -22,8 +22,6 @@ IF ANY ZELDA IS NOT WORKING PLEASE TELL ME FOR FIX IT :V
 # [hinami-chi's v3.1 2026-01-d 22:10.osk.osk](https://drive.google.com/file/d/13cfJ7YCHdNpoX_XqXlrQDN9kSnp1KK_g/view?usp=drivesdk)
 # [;( noz 2026-01-08 21:13.osk.osk](https://drive.google.com/file/d/1hib71LWDKbFDd3vHdc2icUS1K_0vxw2a/view?usp=drivesdk)
 # [hinami-chi's v3.1 2026-01-07 19:41.osk.osk](https://drive.google.com/file/d/1nnhEdUbtEbIW4Ar2ebnGr1ULFgHr5iWh/view?usp=drivesdk)
-# [hinami-chi's v1.1 2025-12-15 22:16.osk.osk](https://drive.google.com/file/d/1GPScGXoIQgEBXTqLAKObYDxNEqf6rMpL/view?usp=drivesdk)
-![](https://i.ibb.co/1fQpnCRz/hinami-chi-s-v1-1-2025-12-15-22-16-osk-screenshot.png)
 
 # [hinami-chi's v1.1 2025-12-15 22:16.osk.osk](https://drive.google.com/file/d/1GPScGXoIQgEBXTqLAKObYDxNEqf6rMpL/view?usp=drivesdk)
 ![](img/hinami-chi_s%20v1.1%202025-12-15%2022_16.osk.jpg)
